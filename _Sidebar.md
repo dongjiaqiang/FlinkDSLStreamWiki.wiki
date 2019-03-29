@@ -1,6 +1,6 @@
 ## 语法
 
-* [创建表](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* 创建表
     * [流表](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [维表](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [结果表]()
