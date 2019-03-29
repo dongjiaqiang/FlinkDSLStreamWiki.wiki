@@ -1,7 +1,7 @@
 ## 语法
 
 * 创建表
-    * [流表](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [流表](https://github.com/dongjiaqiang/FlinkDSLStreamWiki/wiki/%E6%B5%81%E8%A1%A8)
     * [维表](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [结果表]()
 * [API Reference](http://onevcat.github.io/Kingfisher/)
